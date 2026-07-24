@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# Private or bulky competition files
+data/*
+!data/README.md
+*.pkl
+*.joblib
+*.rar
+*.7z
+*.zip
+*.docx
+*.doc
+附件*.xlsx
+附件*.xls
+附件*.csv
+*_标准化后数据.csv
+*_含region_id*.xlsx
+*_数据填充后*.xlsx
+
+# Common generated outputs
+models/
+saved_models/
+logistics_claim_models/
+outputs/
+runs/
+
